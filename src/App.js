@@ -1,5 +1,6 @@
 import CategoryPage from "./pages/CategoryPage/CategoryPage";
-import HomePage from "./pages/HomePage/HomePage";
+import HomePage from "./pages/HomePage/HomePage"; 
+
 import DetailPage from "./pages/DetailPage/DetailPage";
 import CartPage from "./pages/CartPage/CartPage";
 import Header from "./components/Header/Header";
